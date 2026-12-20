@@ -1,5 +1,5 @@
 Name: divested-release
-Version: 20261206
+Version: 20261220
 Release: 1
 Summary: The Divested RPM repository
 License: GPLv3+
@@ -15,9 +15,7 @@ BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
 %install
 install -Dm644 %{_sourcedir}/divested-release.repo %{buildroot}/etc/yum.repos.d/divested-release.repo
 install -Dm644 %{_sourcedir}/RPM-GPG-KEY-divested-2026-01 %{buildroot}/etc/pki/rpm-gpg/RPM-GPG-KEY-divested-2026-01
-install -Dm644 %{_sourcedir}/RPM-GPG-KEY-divested-2020-01 %{buildroot}/etc/pki/rpm-gpg/RPM-GPG-KEY-divested-2020-01
 
 %files
 /etc/yum.repos.d/divested-release.repo
 /etc/pki/rpm-gpg/RPM-GPG-KEY-divested-2026-01
-/etc/pki/rpm-gpg/RPM-GPG-KEY-divested-2020-01
